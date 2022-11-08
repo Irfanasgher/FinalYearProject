@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "webpack-dev-server  --config webpack.dev.config.js --open",
+    "dev": "node init && webpack-dev-server  --config webpack.dev.config.js --open",
     "prod": "webpack --config webpack.prod.config.js -w",
     "server": "nodemon Server/index.js"
   },
@@ -14,7 +14,7 @@
   "license": "ISC",
   "devDependencies": {
     "babel-core": "^6.26.3",
-    "babel-loader": "^6.4.1",
+    "babel-loader": "^9.1.0",
     "babel-plugin-transform-class-properties": "^6.24.1",
     "babel-plugin-transform-object-rest-spread": "^6.26.0",
     "babel-preset-env": "^1.7.0",
